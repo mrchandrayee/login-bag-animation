@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f2f2f2">
+  <title>Login Bag Form Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene">
+    <div class="bag-container" id="bagContainer" aria-label="Animated login bag">
+      <button class="close-btn" id="closeBtn" type="button" aria-label="Close login form">×</button>
+
+      <div class="bag-logo" id="bagLogo" role="button" tabindex="0" aria-label="Click to Login">
+        <span class="bag-handle"></span>
+        <span class="bag-face">
+          <span class="bag-mark">L</span>
+          <span class="bag-cta">Click to<br>Login</span>
+        </span>
+      </div>
+
+      <form class="login-form" id="loginForm" novalidate>
+        <h2>Welcome Back</h2>
+        <div id="messageBox" class="message-box" role="status" aria-live="polite"></div>
+
+        <label class="sr-only" for="emailInput">Email address</label>
+        <input type="email" id="emailInput" placeholder="Email Address" autocomplete="username" required>
+
+        <label class="sr-only" for="passwordInput">Password</label>
+        <input type="password" id="passwordInput" placeholder="Password" autocomplete="current-password" required>
+
+        <button type="submit" id="submitBtn">Sign In</button>
+      </form>
+    </div>
+    <p class="hint" id="hint">Click the bag to open the login form</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
